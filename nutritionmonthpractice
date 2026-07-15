@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nutrition Month</title>
+  <style>
+  table, th, td {border: 2px solid black;background-color:white;}
+  body {text-align:center;background-color:#CFFDBC;}
+  h1 {color:Darkgreen;font-family:Lucida Handwriting;}
+  h2 {color:darkgreen;font-family:Georgia;}
+  th {background-color:green;color:white;}
+  hr {border:2px solid black;}
+  td {padding-top:10px;}
+  </style>
+</head>
+<body>
+<img src="C:\Users\Joseph Aldea\Downloads\_MG_0740.JPG" width="900">
+<h1 class="mate">Nutrition Month</h1>
+<p>Nutrition month is an annual event that occures every July. It aims to raise public awareness about healthy diets, stopping malnutrition, and helping people make smart food choices. </p>
+<hr>
+<h2 class="sy">History</h2>
+<p>Nutrition Month was established in the Philippines on June 25, 1974, through Presidential Decree 491. This law, signed by then-President Ferdinand Marcos, created the National Nutrition Council (NNC) to fight malnutrition. The decree shifted the observance from a one-week campaign in March to a full month of awareness every July.</p>
+<hr>
+<h2>Healthy Habits</h2>
+<table style="width:100;margin: 0 auto; width:40%">
+  <tr>
+    <th>Healthy Habits</th>
+	<th>Benifits</th>
+	<th>Picture</th>
+  </tr>
+  <tr>
+    <td>Eating a balanced diet</td>
+	<td>reduces the risk of chronic diseases, manages body weight, and boosts daily energy levels</td>
+	<td><img src="" style="length:100px;width:100px;"></td>
+  </tr>
+  <tr>
+    <td>Mindful eating</td>
+    <td>helps you stop overeating and enjoy your food more</td>
+    <td><img src=""style="length:100px;width:100px;"></td>
+  </tr>
+  <tr>
+    <td>staying hydrated</td>
+    <td>Regulates body temperature, lubricates joints, flushes waste, and maximizes physical and cognitive performance</td>
+    <td><img src=""style="length:100px;width:100px;"></td>
+  </tr>
+</table>
+<br>
+<a href="">Nutrition Month Website</a>
+</body>
+</html>
